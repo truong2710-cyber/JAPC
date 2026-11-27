@@ -234,7 +234,7 @@ You can also use our trained checkpoints to evaluate without training.
 
 This repository builds upon:
 
-* DSPNet (MedIA 2025)
-* SSL-ALPNet (ECCV 2020)
+* (DSPNet)[https://github.com/tntek/DSPNet] (MedIA 2025)
+* (SSL-ALPNet)[https://github.com/cheng-01037/Self-supervised-Fewshot-Medical-Image-Segmentation] (ECCV 2020)
 
 We thank the original authors for making their code publicly available.
