@@ -2,7 +2,7 @@
 
 <p align="center">
 
-[![Paper](https://img.shields.io/badge/Paper-MICCAI%202026-blue)](https://papers.miccai.org/miccai-2026/0079-Paper3792.html)
+[![Paper](https://img.shields.io/badge/Paper-MICCAI%202026-blue)](https://papers.miccai.org/miccai-2026/paper/3792_paper.pdf)
 [![Code](https://img.shields.io/badge/Python-3.9+-green)](#)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.1+-ee4c2c)](#)
 [![License](https://img.shields.io/badge/License-MIT-yellow)](#)
